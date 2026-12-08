@@ -1,0 +1,7 @@
+modelo,etapa_selecao,qtd_atributos,qtd_colunas_onehot,f1_macro_cv,f1_macro_dp,acuracia_cv,roc_auc_cv,tempo_5folds_seg
+"KNN (k=21, padronizado)",1. Todas (22 atrib.),22,45,0.6922,0.0068,0.7287,0.7837,11.96
+"KNN (k=21, padronizado)",2. Pós-Filtro (16 atrib.),16,28,0.6909,0.0066,0.7289,0.785,9.06
+"KNN (k=21, padronizado)",3. Pós-Wrapper (8 atrib.),8,12,0.6979,0.0073,0.735,0.7867,3.09
+"Árvore de Decisão (Entropia, max_depth=7)",1. Todas (22 atrib.),22,45,0.7115,0.0076,0.7443,0.8001,2.85
+"Árvore de Decisão (Entropia, max_depth=7)",2. Pós-Filtro (16 atrib.),16,28,0.7091,0.0073,0.7434,0.7997,1.83
+"Árvore de Decisão (Entropia, max_depth=7)",3. Pós-Wrapper (8 atrib.),8,12,0.7112,0.0084,0.7441,0.7994,1.01

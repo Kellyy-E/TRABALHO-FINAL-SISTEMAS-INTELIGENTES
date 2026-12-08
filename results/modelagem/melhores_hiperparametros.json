@@ -1,0 +1,42 @@
+{
+  "KNN": {
+    "rotulo": "KNN (Pós-Wrapper, 8 atrib.)",
+    "qtd_atributos": 8,
+    "atributos": [
+      "QTDPARTNOR",
+      "QTDPARTCES",
+      "TPAPRESENT",
+      "QTDFILVIVO",
+      "GRAVIDEZ",
+      "CONSPRENAT",
+      "IDADEMAE",
+      "CAPITAL_PI"
+    ],
+    "melhores_hiperparametros": {
+      "n_neighbors": 45,
+      "weights": "uniform"
+    },
+    "f1_macro_cv_media": 0.7009,
+    "f1_macro_cv_dp": 0.00611
+  },
+  "Arvore_Decisao": {
+    "rotulo": "Árvore de Decisão (Entropia, 8 atrib.)",
+    "qtd_atributos": 8,
+    "atributos": [
+      "QTDPARTNOR",
+      "QTDPARTCES",
+      "TPAPRESENT",
+      "QTDFILVIVO",
+      "GRAVIDEZ",
+      "CONSPRENAT",
+      "IDADEMAE",
+      "CAPITAL_PI"
+    ],
+    "melhores_hiperparametros": {
+      "max_depth": 7,
+      "min_samples_leaf": 50
+    },
+    "f1_macro_cv_media": 0.71124,
+    "f1_macro_cv_dp": 0.00755
+  }
+}

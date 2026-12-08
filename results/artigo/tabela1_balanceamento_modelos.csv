@@ -1,0 +1,7 @@
+modelo,tecnica_balanceamento,f1_macro_cv_media,f1_macro_cv_dp,recall_vaginal_cv_media,acuracia_teste,f1_macro_teste,roc_auc_teste,recall_vaginal_teste,precisao_vaginal_teste,f1_vaginal_teste,recall_cesareo_teste,precisao_cesareo_teste,f1_cesareo_teste
+KNN,"Original (65,5% / 34,5%)",0.7009,0.0068,0.5536,0.7514,0.7153,0.8079,0.5721,0.6621,0.6138,0.846,0.7894,0.8167
+KNN,SMOTE (Oversampling),0.7006,0.0053,0.673,0.7392,0.7186,0.8009,0.6792,0.6098,0.6426,0.7707,0.82,0.7946
+KNN,Random Undersampling,0.685,0.0047,0.8083,0.6958,0.6906,0.7839,0.8202,0.5391,0.6506,0.6301,0.8692,0.7306
+Árvore de Decisão (Entropia),"Original (65,5% / 34,5%)",0.7112,0.0084,0.5897,0.757,0.7202,0.8107,0.5714,0.6749,0.6189,0.8549,0.7909,0.8216
+Árvore de Decisão (Entropia),SMOTE (Oversampling),0.705,0.004,0.7701,0.7278,0.7172,0.8124,0.7725,0.5794,0.6622,0.7043,0.8544,0.7721
+Árvore de Decisão (Entropia),Random Undersampling,0.7017,0.0076,0.7658,0.7226,0.7133,0.8114,0.7868,0.5714,0.662,0.6887,0.8596,0.7647

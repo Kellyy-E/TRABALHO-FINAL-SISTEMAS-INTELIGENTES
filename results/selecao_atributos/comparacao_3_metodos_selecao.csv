@@ -1,0 +1,17 @@
+atributo,grupo,mutual_info,importancia_entropia_media,importancia_gini_media,ordem_entrada_sfs,selecionado_wrapper
+QTDPARTCES,Clínico/Obstétrico,0.070915,0.47448,0.39488,2,True
+QTDFILVIVO,Clínico/Obstétrico,0.004442,0.22619,0.17171,4,True
+IDADEMAE,Socioeconômico/Acesso,0.012208,0.09958,0.10135,7,True
+QTDPARTNOR,Clínico/Obstétrico,0.056558,0.06214,0.19943,1,True
+TPAPRESENT,Clínico/Obstétrico,0.007449,0.05072,0.05236,3,True
+CONSPRENAT,Socioeconômico/Acesso,0.008198,0.02318,0.02285,6,True
+ESCMAE2010,Socioeconômico/Acesso,0.016348,0.01739,0.01376,16,False
+GRAVIDEZ,Clínico/Obstétrico,0.003155,0.01659,0.01953,5,True
+SEMAGESTAC,Clínico/Obstétrico,0.004069,0.01281,0.00947,15,False
+ESTCIVMAE,Socioeconômico/Acesso,0.0077,0.00712,0.00636,11,False
+CAPITAL_PI,Socioeconômico/Acesso,0.000327,0.00387,0.00481,8,True
+KOTELCHUCK,Socioeconômico/Acesso,0.004372,0.00198,0.00084,14,False
+QTDFILMORT,Clínico/Obstétrico,0.001262,0.00163,0.00116,9,False
+RACACORMAE,Socioeconômico/Acesso,0.001192,0.00097,0.00045,13,False
+MESPRENAT,Socioeconômico/Acesso,0.003278,0.00085,0.00075,10,False
+SEXO,Clínico/Obstétrico,4.4e-05,0.00051,0.00029,12,False

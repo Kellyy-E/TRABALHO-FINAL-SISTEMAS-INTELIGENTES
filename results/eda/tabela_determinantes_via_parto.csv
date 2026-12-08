@@ -1,0 +1,49 @@
+determinante,categoria,n_total,pct_amostra,n_cesareo,pct_cesareo,n_vaginal,pct_vaginal
+Cesáreas anteriores (QTDPARTCES),0 (Nenhuma),27809,68.37,15298,55.01,12511,44.99
+Cesáreas anteriores (QTDPARTCES),1 cesárea,9087,22.34,7951,87.5,1136,12.5
+Cesáreas anteriores (QTDPARTCES),2+ cesáreas,3205,7.88,3126,97.54,79,2.46
+Cesáreas anteriores (QTDPARTCES),Ausente (NaN),571,1.4,255,44.66,316,55.34
+Partos normais anteriores (QTDPARTNOR),0 (Nenhum),26595,65.39,20670,77.72,5925,22.28
+Partos normais anteriores (QTDPARTNOR),1 normal,7131,17.53,3136,43.98,3995,56.02
+Partos normais anteriores (QTDPARTNOR),2+ normais,6357,15.63,2593,40.79,3764,59.21
+Partos normais anteriores (QTDPARTNOR),Ausente (NaN),589,1.45,231,39.22,358,60.78
+Escolaridade materna (ESCMAE2010),Sem escol.,42,0.1,23,54.76,19,45.24
+Escolaridade materna (ESCMAE2010),Fund. I,1115,2.74,619,55.52,496,44.48
+Escolaridade materna (ESCMAE2010),Fund. II,7688,18.9,4291,55.81,3397,44.19
+Escolaridade materna (ESCMAE2010),Ens. Médio,22504,55.33,14469,64.3,8035,35.7
+Escolaridade materna (ESCMAE2010),Sup. Incomp.,1866,4.59,1369,73.37,497,26.63
+Escolaridade materna (ESCMAE2010),Sup. Comp.,6884,16.93,5626,81.73,1258,18.27
+Escolaridade materna (ESCMAE2010),Ausente (NaN),573,1.41,233,40.66,340,59.34
+Faixa etária materna (IDADEMAE),11-19,5554,13.66,2907,52.34,2647,47.66
+Faixa etária materna (IDADEMAE),20-24,9672,23.78,5873,60.72,3799,39.28
+Faixa etária materna (IDADEMAE),25-29,10740,26.41,7093,66.04,3647,33.96
+Faixa etária materna (IDADEMAE),30-34,7952,19.55,5694,71.6,2258,28.4
+Faixa etária materna (IDADEMAE),35+,6754,16.61,5063,74.96,1691,25.04
+Raça/cor materna (RACACORMAE),Branca,4584,11.27,3244,70.77,1340,29.23
+Raça/cor materna (RACACORMAE),Parda,31446,77.32,20678,65.76,10768,34.24
+Raça/cor materna (RACACORMAE),Preta,3036,7.46,1924,63.37,1112,36.63
+Raça/cor materna (RACACORMAE),Amarela,199,0.49,133,66.83,66,33.17
+Raça/cor materna (RACACORMAE),Indígena,69,0.17,35,50.72,34,49.28
+Raça/cor materna (RACACORMAE),Ausente (NaN),1338,3.29,616,46.04,722,53.96
+Estado civil materno (ESTCIVMAE),Casada,9670,23.78,7230,74.77,2440,25.23
+Estado civil materno (ESTCIVMAE),Sep./Divorc.,276,0.68,206,74.64,70,25.36
+Estado civil materno (ESTCIVMAE),Solteira,18602,45.74,12217,65.68,6385,34.32
+Estado civil materno (ESTCIVMAE),Viúva,75,0.18,46,61.33,29,38.67
+Estado civil materno (ESTCIVMAE),União Consens.,11673,28.7,6781,58.09,4892,41.91
+Estado civil materno (ESTCIVMAE),Ausente (NaN),376,0.92,150,39.89,226,60.11
+Adequação pré-natal (KOTELCHUCK),Não fez PN,163,0.4,44,26.99,119,73.01
+Adequação pré-natal (KOTELCHUCK),Inadequado,6386,15.7,3776,59.13,2610,40.87
+Adequação pré-natal (KOTELCHUCK),Intermediário,2232,5.49,1266,56.72,966,43.28
+Adequação pré-natal (KOTELCHUCK),Adequado,2276,5.6,1511,66.39,765,33.61
+Adequação pré-natal (KOTELCHUCK),Mais que adeq.,27706,68.12,19081,68.87,8625,31.13
+Adequação pré-natal (KOTELCHUCK),Ausente (NaN),1909,4.69,952,49.87,957,50.13
+Região de residência (CAPITAL_PI),Interior (PI),29884,73.48,19354,64.76,10530,35.24
+Região de residência (CAPITAL_PI),Teresina (Capital),10788,26.52,7276,67.45,3512,32.55
+Apresentação fetal (TPAPRESENT),Cefálica,38418,94.46,24840,64.66,13578,35.34
+Apresentação fetal (TPAPRESENT),Pélvica/Podálica,1640,4.03,1475,89.94,165,10.06
+Apresentação fetal (TPAPRESENT),Transversa,97,0.24,95,97.94,2,2.06
+Apresentação fetal (TPAPRESENT),Ausente (NaN),517,1.27,220,42.55,297,57.45
+Tipo de gravidez (GRAVIDEZ),Única,39785,97.82,25843,64.96,13942,35.04
+Tipo de gravidez (GRAVIDEZ),Dupla,870,2.14,776,89.2,94,10.8
+Tipo de gravidez (GRAVIDEZ),Tripla ou +,3,0.01,3,100.0,0,0.0
+Tipo de gravidez (GRAVIDEZ),Ausente (NaN),14,0.03,8,57.14,6,42.86

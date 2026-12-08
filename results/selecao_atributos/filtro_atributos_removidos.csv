@@ -1,0 +1,7 @@
+removida,mantida,spearman_r,mi_removida,mi_mantida,motivo
+ESCMAE,ESCMAE2010,0.8958,0.01409,0.01635,Duplicata estrutural de escolaridade (padrão antigo em faixas de anos) colinear com ESCMAE2010
+ESCMAEAGR1,ESCMAE2010,0.829,0.0199,0.01635,Duplicata estrutural de escolaridade (12 códigos não-monotônicos) colinear com ESCMAE2010
+GESTACAO,SEMAGESTAC,0.6366,0.00147,0.00407,Versão agrupada em faixas de SEMAGESTAC com menor Informação Mútua
+CONSULTAS,CONSPRENAT,0.6866,0.00609,0.0082,Versão agrupada em faixas de CONSPRENAT com menor Informação Mútua
+QTDGESTANT,QTDFILVIVO,0.901,0.00213,0.00444,Alta colinearidade (|r| >= 0.75) e menor MI
+PARIDADE,QTDFILVIVO,0.7974,0.00018,0.00444,Alta colinearidade (|r| >= 0.75) e menor MI

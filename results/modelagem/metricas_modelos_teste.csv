@@ -1,0 +1,4 @@
+modelo,f1_macro_cv_media,f1_macro_cv_dp,acuracia_teste,f1_macro_teste,roc_auc_teste,pr_auc_cesareo_teste,precisao_vaginal,recall_vaginal,f1_vaginal,precisao_cesareo,recall_cesareo,f1_cesareo,tn_vaginal_correto,fp_vaginal_prev_cesareo,fn_cesareo_prev_vaginal,tp_cesareo_correto,tempo_ajuste_seg
+Baseline (Dummy - Majoritária),0.3957,0.0,0.6547,0.3957,0.5,0.6547,0.0,0.0,0.0,0.6547,1.0,0.7913,0,2809,0,5326,0.99
+"KNN (Pós-Wrapper, 8 atrib.)",0.7009,0.0061,0.7514,0.7153,0.8079,0.881,0.6621,0.5721,0.6138,0.7894,0.846,0.8167,1607,1202,820,4506,26.12
+"Árvore de Decisão (Entropia, 8 atrib.)",0.7112,0.0076,0.757,0.7202,0.8107,0.8794,0.6749,0.5714,0.6189,0.7909,0.8549,0.8216,1605,1204,773,4553,15.27
